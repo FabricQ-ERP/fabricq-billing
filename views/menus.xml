@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_suite.menu_billing" model="ir.ui.menu">
+        <field name="action" ref="fabricq_billing_run_action"/>
+    </record>
+    <menuitem id="menu_fabricq_billing_run" name="Norēķinu periodi" parent="fabricq_suite.menu_billing" action="fabricq_billing_run_action" sequence="10"/>
+    <menuitem id="menu_fabricq_tariff" name="Tarifi" parent="fabricq_suite.menu_billing" action="fabricq_tariff_action" sequence="20"/>
+</odoo>

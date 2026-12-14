@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_fabricq_billing_run,fabricq.billing.run,fabricq.billing.run,base.group_user,crud,
+access_fabricq_tariff,fabricq.tariff,fabricq.tariff,base.group_user,crud,

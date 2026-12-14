@@ -1,0 +1,17 @@
+{'name': 'FabricQ: Ūdens norēķini',
+ 'summary': 'Water and sewerage billing: tariffs and billing runs from meter readings',
+ 'description': 'Ūdenssaimniecības pakalpojumu norēķini: tarifi un norēķinu periodi, kuros no apstiprinātiem '
+                'skaitītāju rādījumiem masveidā izraksta rēķinus.',
+ 'version': '20.0.0.1.0',
+ 'category': 'FabricQ',
+ 'author': 'FabricQ',
+ 'website': 'https://github.com/FabricQ-ERP/fabricq-billing',
+ 'license': 'LGPL-3',
+ 'depends': ['fabricq_utility_meter', 'account', 'fabricq_suite'],
+ 'data': ['security/ir.access.csv',
+          'views/billing_run_views.xml',
+          'views/tariff_views.xml',
+          'views/menus.xml',
+          'data/sample_data.xml'],
+ 'installable': True,
+ 'application': False}

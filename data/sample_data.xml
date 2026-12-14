@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sample_fabricq_billing_run_1" model="fabricq.billing.run">
+        <field name="name">2026. gada novembris</field>
+        <field name="date_from">2026-11-01</field>
+        <field name="date_to">2026-11-30</field>
+        <field name="state">done</field>
+        <field name="reading_count">73</field>
+        <field name="invoice_count">6</field>
+    </record>
+    <record id="sample_fabricq_billing_run_2" model="fabricq.billing.run">
+        <field name="name">2026. gada decembris</field>
+        <field name="date_from">2026-12-01</field>
+        <field name="date_to">2026-12-31</field>
+        <field name="state">draft</field>
+        <field name="reading_count">6</field>
+    </record>
+    <record id="sample_fabricq_tariff_1" model="fabricq.tariff">
+        <field name="name">Ūdensapgāde</field>
+        <field name="price">1.20</field>
+        <field name="date_from">2026-01-01</field>
+    </record>
+    <record id="sample_fabricq_tariff_2" model="fabricq.tariff">
+        <field name="name">Kanalizācija</field>
+        <field name="price">1.05</field>
+        <field name="date_from">2026-01-01</field>
+    </record>
+</odoo>
